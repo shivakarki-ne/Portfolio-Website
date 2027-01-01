@@ -108,7 +108,8 @@ document.addEventListener("DOMContentLoaded", () => {
       { src: "assets/Projects/5.png", alt: "Blueberry ice cream poster" }
     ],
     "Social Content Set": [
-      { src: "assets/Projects/7.jpg", alt: "S-Eternal College admission social media design" }
+      { src: "assets/Projects/7.jpg", alt: "S-Eternal College admission social media design" },
+      { src: "assets/Projects/6.png", alt: "Social media content design" }
     ],
     "Image Manipulation": [
       { src: "assets/Projects/8.jpg", alt: "Red car photo manipulation poster" }
