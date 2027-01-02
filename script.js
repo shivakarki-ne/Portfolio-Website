@@ -129,6 +129,12 @@ document.addEventListener("DOMContentLoaded", () => {
     "News Design": [
       { src: "assets/Projects/13.jpg", alt: "Breaking news graphic about power outages" },
       { src: "assets/Projects/14.jpg", alt: "Breaking news graphic about fuel prices" }
+    ],
+    "Video Editing Projects": [
+      { src: "assets/comingsoon.jpg", alt: "Video editing projects coming soon" }
+    ],
+    "Music Production Projects": [
+      { src: "assets/comingsoon.jpg", alt: "Music production projects coming soon" }
     ]
   };
 
